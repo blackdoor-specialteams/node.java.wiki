@@ -1,4 +1,3 @@
-# node.java
 ## What
 node.java is a fully async HTTP server similar to node.js, but in java. You could use node.java to create a RESTfull API, host static content or make a website.
 ## Why
