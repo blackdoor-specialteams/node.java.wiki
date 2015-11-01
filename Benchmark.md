@@ -1,0 +1,3 @@
+## Test Bench
+We compared <spring/jersey>, node.js, and node.java. The test machine was an i5-2500k, 16GB ram, 850 evo SSD connected over CAT-5e to <insert request machine here>.   
+To test, we had each server handle requests by brute-force computing the Fibonacci sequence up to the <n>th number, writing that sequence to a file and sleeping for 200<higher or lower?>ms (to simulate a micro-service call) and then returning that sequence. The requesting machine kept 10k simultaneous connections open (by sending another request when there were less than 10k un-responded requests) for 5 minutes. 
