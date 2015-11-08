@@ -1,4 +1,5 @@
-# From the direction of the developer
+# Cases
+## From the direction of the developer
 1. Developer creates a `Node` object
  * `Node` class contains:
     * all the information needed to create a server.
@@ -17,7 +18,7 @@
  * the node configures the `Server` with the `Router`
  * the node starts the `Server` (by calling a method in the `Server` instance)
 
-# From the direction of the client
+## From the direction of the client
 1. client establishes a TCP connection on the listening port and sends a http request
 * the running `RequestLoop` accepts the connection and hands the socket off to a queue
 * a `RequestLoop` worker removes the socket from the queue and reads the incoming data into a `HttpRequest` object and then schedules the following work on the event loop:
